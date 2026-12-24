@@ -17826,3 +17826,91 @@ html[data-theme="dark"] .update-force-banner {
 html[data-theme="dark"] .update-grace-banner {
   color: #fcd34d;
 }
+
+
+/* === Museku Modern Blue Minimalist Theme & Card Layout === */
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.12);
+  --card-active-border: #93c5fd;
+}
+
+:root[data-theme="dark"] {
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-soft: rgba(59, 130, 246, 0.2);
+  --card-active-border: #3b82f6;
+}
+
+.account-row {
+  border-radius: 14px !important;
+  border: 1px solid var(--border) !important;
+  margin-bottom: 8px !important;
+  padding: 12px 14px !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.account-row:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+}
+
+.account-row.active {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 1px var(--primary-soft), 0 4px 14px rgba(37, 99, 235, 0.12);
+}
+
+/* === Museku VPS Routing Bar & Modal === */
+.museku-vps-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.museku-vps-pill:hover {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.museku-vps-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--text-muted);
+}
+
+.museku-vps-dot.connected {
+  background: var(--online);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+.museku-vps-dot.error {
+  background: var(--danger);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+.museku-vps-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.museku-vps-card.active {
+  border-color: var(--primary);
+  background: var(--card-active);
+}

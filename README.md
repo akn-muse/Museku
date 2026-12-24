@@ -1,4 +1,18 @@
-# 叠号（Multi-Agent Account Manager）
+# Museku
+
+> Fork dari [ldjx7/multi-agent-account-manager](https://github.com/ldjx7/multi-agent-account-manager) dengan tampilan minimalis modern beraksen biru, layout kartu akun, dan fitur routing VPS in-app.
+
+### Fitur Utama Museku
+- **Tema Dark/Light Minimalis Modern**: Aksen warna biru (`#2563eb` / `#3b82f6`) dengan layout gaya kartu akun.
+- **Branding & Ikon Baru**: Menggunakan identitas dan ikon **Museku**.
+- **Routing VPS In-App (`src/vps.ts`)**:
+  - Banyak profil koneksi dengan **satu rute aktif** bersama untuk semua slot.
+  - **6 Mode**: Langsung (Direct), SOCKS5, HTTP, SSH Tunnel, VLESS, dan VMess.
+  - **VMess/VLESS via proxy lokal `127.0.0.1:1080`**: Traffic hanya diarahkan di dalam WebView aplikasi (tanpa izin VPN Android).
+  - **Fail-Closed & Tes IP Keluar**: Tidak diam-diam kembali ke koneksi langsung jika gagal, disertai status terhubung, tes IP keluar, dan tombol putuskan.
+  - **Penyimpanan Terenkripsi**: Kata sandi proxy/SSH dan tautan VMess/VLESS disimpan terenkripsi AES-GCM.
+
+---
 
 **简体中文** | [English](README.en.md)
 
